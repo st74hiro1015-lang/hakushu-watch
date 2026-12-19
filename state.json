@@ -1,0 +1,179 @@
+{
+  "sources": {
+    "norifune_hakushu": {
+      "last_seen_iso": "2026-12-19T08:28:27+00:00",
+      "seen_keys": [
+        "06ad0cea5f74eff7",
+        "07c3ed0aca652735",
+        "15071ff93234de6c",
+        "151b28960223eb5f",
+        "19c8eb650e9af225",
+        "1f899f92285577c1",
+        "21cff5ce12a766cc",
+        "25e049650c8a9641",
+        "28c66230c857c18a",
+        "3531cd14df7b83ed",
+        "3b1c61f5932fe7e5",
+        "4a766328e46b9a0c",
+        "4ab8e7d12db77393",
+        "55a6877ca35ae0b8",
+        "5b0b4c0954149e03",
+        "7282db2548d97cda",
+        "748026d73fa9bc1b",
+        "79bd838ad57a9767",
+        "806f21c4443e930d",
+        "8102c225b8cfd18b",
+        "81d4231ba6af1d41",
+        "9c4416c608fdfba3",
+        "a2bca42dc3613e67",
+        "a2c0cdb4abc72235",
+        "a65bdc6f5bdc9c9f",
+        "af97a8b8c12c6470",
+        "c4c7a52403107936",
+        "d4bfb28c77d7c0ad",
+        "d98b23452adec472",
+        "db2cfa78de5a1fb6",
+        "ddff4b4281440b67",
+        "f4c253aab7a7f7f5",
+        "f79a508070010924"
+      ]
+    },
+    "norifune_lottery_whisky": {
+      "last_seen_iso": "2026-12-19T08:28:32+00:00",
+      "seen_keys": [
+        "0fa3290b586dd185",
+        "0ff0cb171ef19f66",
+        "14643ea1228354d6",
+        "1aa259d514eec63e",
+        "303fcfd4cc2c5b6b",
+        "3b226bec3e5efc90",
+        "42861e39044fcc63",
+        "45858c395a9cf797",
+        "470e7da667b2f453",
+        "482ce7684bfe552e",
+        "4a99e39cabd5a214",
+        "5018a29ea18cace6",
+        "564a3228fbb97cfb",
+        "5654a19011f285bb",
+        "5bd7ee243828f448",
+        "5ed019f64761f74e",
+        "5ed6bf0b6415837b",
+        "65488d11d921cd18",
+        "6858b1522d76a097",
+        "7abe23484f72a130",
+        "7f98deaa3a0e0cc6",
+        "8bf2ce754cfc28ad",
+        "934957c84c5b5682",
+        "a034fa869f16b971",
+        "a400fe24de0cf91a",
+        "a9cc0c4e8727104f",
+        "aa0513349b2b82d4",
+        "b4593b9cb18f7999",
+        "bce1580d9bfd3c1d",
+        "c0e134149fc5daf1",
+        "c15ba6cf6f4bc3b8",
+        "d034099bd9b66ded",
+        "d03dfcd9789b68ce",
+        "d0a93f0d0ab473df",
+        "d2d8ffe383cde452",
+        "d882fadc11aaed44",
+        "da4d58532332518b",
+        "dbf10b7421d3eb30",
+        "dbf3c64a76ef2195",
+        "dc46f5ca8c47a70b",
+        "e4658e9f27644567",
+        "ee1fcb385e0ab5d4",
+        "f0a064d79d4e6582",
+        "ffaa7ad1a8d6e5d9"
+      ]
+    },
+    "norifune_tokyucard": {
+      "last_seen_iso": "2026-12-19T08:28:30+00:00",
+      "seen_keys": [
+        "ab4ca8a2f525fc77"
+      ]
+    },
+    "nyuka_now_hakushu_lottery": {
+      "last_seen_iso": "2026-12-19T08:28:18+00:00",
+      "seen_keys": [
+        "023aae1858a32e02",
+        "115db662608ef61a",
+        "1b1b7c8bf760cc2a",
+        "2aa82fd7cd724013",
+        "3476af69be7f894b",
+        "4348488113a5ddf1",
+        "4eeab24b60a46231",
+        "5d1ec156cc4d088c",
+        "7fc849a618ee8656",
+        "8588fcb622a26967",
+        "8b4e89448042c5d5",
+        "ce17fc3ed3b58121",
+        "fa41663a77370f82"
+      ]
+    },
+    "nyuka_now_restock": {
+      "last_seen_iso": "2026-12-19T08:28:24+00:00",
+      "seen_keys": []
+    },
+    "nyuka_now_yamazaki_lottery": {
+      "last_seen_iso": "2026-12-19T08:28:22+00:00",
+      "seen_keys": [
+        "126cf21b8756a8db",
+        "16432e84a857dda9",
+        "1a0564acc72f3c77",
+        "214305b513b0f149",
+        "4e05832380f82f18",
+        "4f46a233440d9081",
+        "508573c00303aa30",
+        "5be533634cf8e3a1",
+        "5ed273f0ea1a2b8b",
+        "765721da5da1c554",
+        "77962e58314de254",
+        "8330166450eaf82c",
+        "92a39111d7d0f1c4",
+        "d5a316aaba5e9028",
+        "e7120bcfb6ccfed3",
+        "f3ca159823919fb8"
+      ]
+    },
+    "suntory_hakushu_distillery_news": {
+      "last_seen_iso": "2026-12-19T08:28:41+00:00",
+      "seen_keys": []
+    },
+    "suntory_hakushu_product": {
+      "last_seen_iso": "2026-12-19T08:28:35+00:00",
+      "seen_keys": [
+        "b492e44eb10441f0",
+        "bc7e1e6edee315aa"
+      ]
+    },
+    "suntory_hibiki_product": {
+      "last_seen_iso": "2026-12-19T08:28:39+00:00",
+      "seen_keys": [
+        "6101ccbfaf87f689",
+        "a94dc2402c13d705"
+      ]
+    },
+    "suntory_yamazaki_product": {
+      "last_seen_iso": "2026-12-19T08:28:37+00:00",
+      "seen_keys": [
+        "100996c0b56c9f14",
+        "1d3d9a32d1ee4b2e",
+        "7708c21f661ded0c",
+        "955ec29b2b48382b",
+        "cc6fa7a626397f20"
+      ]
+    },
+    "takashimaya_takasaki_home": {
+      "last_seen_iso": "2026-12-19T08:28:44+00:00",
+      "seen_keys": []
+    },
+    "takashimaya_whisky_lounge": {
+      "last_seen_iso": "2026-12-19T08:28:50+00:00",
+      "seen_keys": [
+        "262ffdf55aa99b43"
+      ]
+    }
+  },
+  "version": 2
+}
